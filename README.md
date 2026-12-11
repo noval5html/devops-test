@@ -29,6 +29,7 @@ jawaban/TEMPLATE-JAWABAN.md          tempat kandidat menulis jawaban tertulis
 | AI assistant | **Tidak boleh** — diverifikasi di sesi tanya jawab 20 menit |
 | Bentuk jawaban | Tertulis: isi `jawaban/TEMPLATE-JAWABAN.md`. Praktik: perbaiki `praktik/starter/`, tulis `NOTES.md`, jalankan `bash praktik/verify/check.sh` |
 | Standar jawaban kasus | Wajib menyebut **perintah + bukti/output**, bukan kesimpulan saja |
+| Bukti screenshot | Wajib: tertulis → `jawaban/bukti/`, praktik → `praktik/bukti/`. Satu gambar memuat perintah **dan** output-nya |
 
 Kalau kandidat tidak bisa menjelaskan jawabannya sendiri saat sesi tanya jawab, nilai bagian itu
 dibatalkan — ini penjaga utama supaya jawaban tidak hasil AI.
@@ -53,6 +54,7 @@ kehilangan apa pun.
   `docker compose down -v`).
 - Kebiasaan benar: image non-root, data di volume, secret dari `.env`, healthcheck, migrasi idempoten.
 - Kejelasan menulis: bisa menjelaskan ke orang lain.
+- Kedisiplinan bukti: screenshot yang memperlihatkan perintah + output, bukan potongan hasil akhir.
 
 ## Untuk penilai
 

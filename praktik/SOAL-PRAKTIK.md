@@ -19,7 +19,11 @@ Bagian ini dikerjakan **di laptop kandidat sendiri**. Tidak ada akses ke server 
    buat** di `praktik/starter/NOTES.md`.
 4. Setelah selesai, jalankan `bash praktik/verify/check.sh` dan tempelkan output terakhirnya di
    `NOTES.md`. Skrip ini yang dipakai penilai, jadi pastikan **semua PASS**.
-5. Commit hasil kerjamu (`git add -A && git commit`) lalu kirim link repo/zip.
+5. Simpan **screenshot bukti** di `praktik/bukti/` — minimal satu per tugas, mis.
+   `praktik/bukti/tugas1-health.png`, `praktik/bukti/tugas2-counter.png`. Setiap gambar harus memuat
+   **perintah dan output-nya dalam satu layar** (jangan hanya hasil akhirnya). Kalau ada data sensitif,
+   blur bagian itu saja.
+6. Commit hasil kerjamu (`git add -A && git commit`) lalu kirim link repo/zip.
 
 Total waktu yang disarankan: **75 menit**. Skor praktik 25 poin + bonus 5.
 

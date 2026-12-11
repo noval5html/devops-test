@@ -200,6 +200,13 @@ else
     echo "INFO  NOTES.md belum ada (bonus tidak dinilai otomatis — diperiksa manual)"
 fi
 
+SHOTS="$(ls ../bukti/*.png ../bukti/*.jpg 2>/dev/null | wc -l | tr -d '[:space:]')"
+if [ "${SHOTS:-0}" -ge 3 ]; then
+    ok "screenshot bukti ditemukan: $SHOTS file di praktik/bukti/"
+else
+    echo "INFO  screenshot bukti: ${SHOTS:-0} file di praktik/bukti/ (dianjurkan minimal 1 per tugas — dinilai manual)"
+fi
+
 echo "=============================================="
 printf " HASIL: %d PASS, %d FAIL\n" "$pass" "$fail"
 echo "=============================================="
