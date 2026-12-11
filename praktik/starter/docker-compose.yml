@@ -1,0 +1,37 @@
+# Starter praktik — SENGAJA RUSAK
+#
+# Jangan menganggap file ini contoh yang benar. Ada beberapa kesalahan di sini dan di
+# app/Dockerfile. Tugasmu ada di ../SOAL-PRAKTIK.md.
+#
+# Petunjuk awal:
+#   docker compose up -d --build      lalu baca pesan errornya
+#   docker compose logs app
+#   docker compose ps
+
+services:
+  app:
+    build: ./app
+    ports:
+      - "8080:8000"
+    environment:
+      PORT: "8000"
+      DATA_FILE: /data/counter.txt
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: appdb
+      POSTGRES_USER: appuser
+      POSTGRES_PASSWORD: apppass123
+    volumes:
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+
+  migrate:
+    image: postgres:16-alpine
+    depends_on:
+      - db
+    volumes:
+      - ./db:/db:ro
+    environment:
+      PGPASSWORD: apppass123
+    command: psql -h db -U appuser -d appdb -f /db/schema.sql
